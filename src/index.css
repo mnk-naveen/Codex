@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+.inputfield{
+    padding: 5px 10px;
+    border: none;
+    outline:none;
+    border-radius: 4px;
+}
+.labelfield{
+    padding:10px 0 2px ;
+}
+.sectionHead{
+    margin-left: 10%;
+}
+
+table tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+table tr:nth-child(even) {
+  background-color: #b6b6b6;
+  color: white;
+}
